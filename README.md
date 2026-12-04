@@ -1,43 +1,69 @@
+ 
 # AegisSIEM
 
-Sistema modular de gerenciamento e análise de eventos de segurança (SIEM), desenvolvido em Python para fins educacionais e profissionais.
+Sistema modular de gerenciamento e análise de eventos de segurança (SIEM), desenvolvido em Python, com foco em defesa cibernética, Blue Team e operações de SOC.
 
 ## Objetivo
 
-Automatizar a interpretação de registros de segurança e identificar comportamentos potencialmente suspeitos.
+Desenvolver uma solução capaz de coletar, normalizar e analisar registros de segurança, identificar comportamentos potencialmente suspeitos e gerar alertas.
 
 ## Status do projeto
 
-Em desenvolvimento — versão v0.1.0 planejada.
+Em desenvolvimento — fase inicial de implementação.
 
-## Funcionalidades planejadas
+Versão v0.1.0 planejada.
 
-- Coleta de logs simulados.
-- Normalização e validação de eventos.
-- Detecção de falhas de autenticação.
-- Identificação de possíveis ataques de força bruta.
-- Geração de alertas de segurança.
-- Testes automatizados.
-- Dashboard de monitoramento em versões futuras.
+## Funcionalidades implementadas
+
+- Laboratório de detecção básica por limite de tentativas.
+- Laboratório interativo de detecção.
+- Validação de entradas.
+- Tratamento de exceções.
+- Rejeição de valores inválidos.
+
+## Testes realizados
+
+| Laboratório | Testes manuais | Resultado |
+|---|---:|---|
+| Detecção básica | 5 | Aprovados |
+| Detecção interativa | 9 | Aprovados |
+| Total | 14 | Aprovados |
 
 ## Tecnologias
 
 - Python 3.14
-- JSONL
 - Git
 - GitHub
 
-## Arquitetura
+## Como executar os laboratórios
+
+```bash
+python labs/01_detection_basics.py
+python labs/02_detection_input.py
+```
+
+## Arquitetura planejada
 
 Monólito modular com separação de responsabilidades.
 
+## Próximas funcionalidades
+
+- Coleta de logs JSONL.
+- Normalização de eventos.
+- Motor de detecção.
+- Geração de alertas.
+- Banco de dados SQLite.
+- Testes automatizados.
+- Dashboard SOC.
+- Correlação de eventos.
+
 ## Segurança e privacidade
 
-O desenvolvimento e os testes utilizarão dados simulados e ambientes controlados ou explicitamente autorizados.
+Os laboratórios utilizam dados simulados. Os testes de segurança serão realizados exclusivamente em ambientes próprios, controlados ou explicitamente autorizados.
 
-## Finalidade
+## Limitações atuais
 
-Projeto de portfólio profissional voltado ao desenvolvimento de competências em engenharia de software, defesa cibernética, Blue Team e operações de SOC.
+O projeto ainda não constitui um SIEM operacional. As funcionalidades implementadas são laboratórios educacionais que servirão de base para o desenvolvimento do sistema.
 
 ## Licença
 
