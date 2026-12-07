@@ -67,4 +67,5 @@ O projeto ainda não constitui um SIEM operacional. As funcionalidades implement
 
 ## Licença
 
-MIT — arquivo de licença pendente.
+Este projeto está licenciado sob a licença MIT.
+Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
